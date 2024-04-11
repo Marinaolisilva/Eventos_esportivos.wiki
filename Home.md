@@ -223,3 +223,19 @@ class _ElevatedButtonExampleState extends State<ElevatedButtonExample> {
 </p>
 
 <br>
+
+# Referência bibliográficas
+<p>Text widgets. Disponível em: <https://docs.flutter.dev/ui/widgets/text>. Acesso em: 8 abr. 2024.
+Flutter | Textfield | Byte§apiens. Disponível em: <https://bytesapiens.com.br/tutoriais/desenvolvimento_mobile/flutter/textfield/>. Acesso em: 8 abr. 2024.</p>
+<br>
+<p>RIVAS, R. Welcome Screen com texto animado utilizando Flutter. Disponível em: <https://medium.com/@rodrigorivasdev/welcome-screen-com-texto-animado-utilizando-flutter-c9750066c5f1>. Acesso em: 8 abr. 2024.</p>
+<br>
+<p>Como estilizar o TextFormField no Flutter? – Blog – Lucas Baradel Marchiori. Disponível em: <https://blog.lucasbmarchiori.com.br/estilizando-seu-textformfield-flutter/>. Acesso em: 8 abr. 2024.</p>
+<br>
+<p>Flutter: Criando layouts com Center, Column e Row. Disponível em: <https://www.devmedia.com.br/flutter-criando-layouts-com-center-column-e-row/40743>. Acesso em: 8 abr. 2024.</p>
+<br>
+<p>Text class - widgets library - Dart API. Disponível em: <https://api.flutter.dev/flutter/widgets/Text-class.html>. Acesso em: 8 abr. 2024.
+ElevatedButton class - material library - Dart API. Disponível em: <https://api.flutter.dev/flutter/material/ElevatedButton-class.html>.. Acesso em: 10 abr. 2024.</p>
+<br>
+<p>CLASSE de imagem. Disponível em: https://api.flutter.dev/flutter/widgets/Image-class.html. Acesso em: 09 abr. 2024.</p>
+<br>

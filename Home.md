@@ -22,44 +22,6 @@
 
 # Widgets:
 
-## Image;
-<p> Na tela 2 serão apresentadas imagens que no flutter são criadas através do widget "image" que apresenta uma imagem e suporta os formatos JPEG, PNG, GIF, animado, entre outras. </p>
-<p> Exemplo de aplicação em código: 
-
-@immutable
-class CustomNetworkImage extends ImageProvider<Uri> {
-  const CustomNetworkImage(this.url);
-
-  final String url;
-
-  @override
-  Future<Uri> obtainKey(ImageConfiguration configuration) {
-    final Uri result = Uri.parse(url).replace(
-      queryParameters: <String, String>{
-        'dpr': '${configuration.devicePixelRatio}',
-        'locale': '${configuration.locale?.toLanguageTag()}',
-        'platform': '${configuration.platform?.name}',
-        'width': '${configuration.size?.width}',
-        'height': '${configuration.size?.height}',
-        'bidi': '${configuration.textDirection?.name}',
-      },
-    );
-    return SynchronousFuture<Uri>(result);
-  }
-
-  static HttpClient get _httpClient {
-    HttpClient? client;
-    assert(() {
-      if (debugNetworkImageHttpClientProvider != null) {
-        client = debugNetworkImageHttpClientProvider!();
-      }
-      return true;
-    }());
-    return client ?? HttpClient()
-      ..autoUncompress = false;
-  }</p>
-<br>
-
 ## Slide:
 <p> Na tela 1 terá o widget slide, no qual cria um controle deslizante, quando o estado do controle muda o widget chama o seu retorno. </p>
 <p> Exemplo de aplicação em código:
@@ -114,6 +76,46 @@ class _SliderExampleState extends State<SliderExample> {
 }
 </p>
 <br>
+
+## Image;
+<p> Na tela 2 serão apresentadas imagens que no flutter são criadas através do widget "image" que apresenta uma imagem e suporta os formatos JPEG, PNG, GIF, animado, entre outras. </p>
+<p> Exemplo de aplicação em código: 
+
+@immutable
+class CustomNetworkImage extends ImageProvider<Uri> {
+  const CustomNetworkImage(this.url);
+
+  final String url;
+
+  @override
+  Future<Uri> obtainKey(ImageConfiguration configuration) {
+    final Uri result = Uri.parse(url).replace(
+      queryParameters: <String, String>{
+        'dpr': '${configuration.devicePixelRatio}',
+        'locale': '${configuration.locale?.toLanguageTag()}',
+        'platform': '${configuration.platform?.name}',
+        'width': '${configuration.size?.width}',
+        'height': '${configuration.size?.height}',
+        'bidi': '${configuration.textDirection?.name}',
+      },
+    );
+    return SynchronousFuture<Uri>(result);
+  }
+
+  static HttpClient get _httpClient {
+    HttpClient? client;
+    assert(() {
+      if (debugNetworkImageHttpClientProvider != null) {
+        client = debugNetworkImageHttpClientProvider!();
+      }
+      return true;
+    }());
+    return client ?? HttpClient()
+      ..autoUncompress = false;
+  }</p>
+<br>
+
+
 
 ## Text:
 <p>Nas telas 3 e 4 serão apresentados textos, que no Flutter são feitos através do widget text. Esse widget exibe e estabiliza textos, possibilitando que as aplicações mostrem textos, mensagens e títulos. 

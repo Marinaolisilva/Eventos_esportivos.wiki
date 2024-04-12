@@ -2,6 +2,7 @@
 
 <p> As telas 1, 2, e 3 serão dinãmicas, já a tela 4 será apenas estática. Elas serão da seguinte forma:</p>
 <br>
+
 ## Tela 1
 <br>
 <p> Na tela 1, será apresentado os eventos semanais e dividos por tipos, nesse caso, diferentes tipos esportivos. Ao clicar em um ícone de tipos de evento poderá ter acesso a tela 2. </p>

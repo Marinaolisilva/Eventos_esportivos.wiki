@@ -1,6 +1,6 @@
 ## Layout:
 
-<p> As telas 1, 2, e 3 serão dinãmicas, já a tela 4 será apenas estática. Elas serão da seguinte forma:</p>
+<p> As telas 1, 2, e 3 poderão ser  dinâmicas, já a tela 4 será apenas estática. Elas serão da seguinte forma:</p>
 <br>
 
 ## Tela 1

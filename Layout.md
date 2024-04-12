@@ -12,7 +12,7 @@
 <br>
 <div align="center">
 
-https://github.com/Marinaolisilva/Eventos_esportivos/blob/main/img/tela_2.PNG
+![](https://github.com/Marinaolisilva/Eventos_esportivos/blob/main/img/tela_2.PNG)
 
 </div>
 <br>
@@ -21,7 +21,7 @@ https://github.com/Marinaolisilva/Eventos_esportivos/blob/main/img/tela_2.PNG
 <br>
 <div align="center">
 
-https://github.com/Marinaolisilva/Eventos_esportivos/blob/main/img/tela_3.PNG
+![](https://github.com/Marinaolisilva/Eventos_esportivos/blob/main/img/tela_3.PNG)
 
 </div>
 <br>
@@ -29,7 +29,7 @@ https://github.com/Marinaolisilva/Eventos_esportivos/blob/main/img/tela_3.PNG
 <br>
 <div align="center">
 
-https://github.com/Marinaolisilva/Eventos_esportivos/blob/main/img/tela_5.PNG
+![](https://github.com/Marinaolisilva/Eventos_esportivos/blob/main/img/tela_5.PNG)
 
 </div>
 <br>
